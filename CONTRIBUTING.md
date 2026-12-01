@@ -135,8 +135,8 @@ chore(infra) : Caddy HTTPS 설정 추가
 
 ### 머지
 
-- 방식은 squash merge예요. 기능 단위로 PR을 나누어 한 PR이 한 커밋으로 `dev`에 들어가요.
-- 본인 PR은 본인이 머지하지 않아요.
+- 리뷰어 최소 1명이 approve하면 PR 작성자가 직접 머지해요.
+- 방식은 merge commit(Create a merge commit)이에요. PR 안의 커밋이 그대로 `dev`에 남으니까 커밋은 의도별로 나눠요.
 - 머지 후 브랜치는 삭제해요.
 
 ## 6. 공유 규칙 문서
